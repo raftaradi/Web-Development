@@ -1,0 +1,41 @@
+.position-demo
+{
+    height: 200px;
+    border:1px solid rgb(20, 1, 1);
+    margin:20px;
+    position: relative;
+}
+
+.relative 
+{
+    background-color: lightblue;
+    padding:10px;
+    /* ye sab property tabhi active hota hai jab position reative hota hai */
+    top:20px;
+    left:20px;
+    position: relative;
+    /* relative dene se hum usmne top left right ye sab property use kar sakte hai */
+}
+
+.absolute
+{
+    background-color: red;
+    
+   
+  
+    position: absolute;
+    /* fix position dene se position fix ho jaata hai */
+    padding: 10px;
+}
+
+.fixed
+{
+    background-color: red;
+    top:50px;
+    right: 20px;
+    
+  
+    position: fixed;
+    /* fix position dene se position fix ho jaata hai */
+    padding: 10px;
+}

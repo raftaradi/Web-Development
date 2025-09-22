@@ -1,0 +1,24 @@
+.float-demo
+{
+    border:1px solid black;
+    padding:20px;
+    margin:20px;
+}
+
+.float-left
+{
+    float:left;
+    margin-right:10px;
+
+}
+
+.clear
+{
+    clear:both;
+}
+
+img
+{
+    height:100px;
+    width:100px;
+}

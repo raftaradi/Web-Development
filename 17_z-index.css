@@ -1,0 +1,38 @@
+.z-demo
+{
+    position: relative;
+    
+    width: 200px;
+    height:200px;
+    border:1px solid black;
+}
+
+.box
+{
+    position:absolute;
+    width:100px;
+    height:100px;
+    color:#fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.z1
+{
+    background-color: rgb(213, 27, 27,0.7);
+    top:20px;
+    left:20px;
+    z-index:1;
+    /* lower z-index */
+}
+
+.z2
+{
+    background-color: rgba(28, 28, 237, 0.7);
+    top:50px;
+    left:50px;
+    z-index:2;
+    /* higher z-index */
+}
+

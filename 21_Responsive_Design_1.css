@@ -1,0 +1,58 @@
+body
+{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin:20px;
+}
+
+.container
+{
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+}
+
+.item
+{
+    background-color: rgb(73, 9, 236);
+    color:white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* media Query for tablet and desktop */
+ @media (min-width:768px) 
+ {
+    .container
+    {
+        flex-direction: row;
+        /* item placed horizontally on large screens  */
+        justify-content: center;
+        /* centre the row horizontally */
+    }
+
+    .item
+    {
+        flex:1;
+        /* allow items to grow equally */
+        max-width:200px;
+        /* optional max width per item */
+    }
+
+ }
+
+ /* Media Query for small MOnbile Devices(max-width:480px) */
+
+ @media (max-width:480px) 
+ {
+    body
+    {
+        font-size: 14px;
+        /* smaller font size for small devices */
+    }
+
+    .item
+    {
+        padding:10px;
+        /* less padding on every small devices */
+    }
+ }

@@ -1,0 +1,39 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.flex-container {
+  border: 2px solid red;
+  padding: 20px;
+  display: flex;
+  /* box responsive ho jata hai */
+  flex-wrap: wrap;
+  /* items responsive ho jata hai */
+  justify-content: space-around;
+  /* horizontal distribution(nain axis) */
+  /* all item equally hota hai */
+  /* justify-content: space-between; */
+  gap: 15px;
+  align-items: center;
+  /* vertical allignment (Cross Axis) */
+}
+
+.item {
+  background-color: rgb(107, 12, 232);
+  color: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgb(19, 2, 2,0.2);
+  min-width:150px;
+  flex:1 1 150px;
+  /* 1 ka matlab khichna 1 ka matlab sikodna 150 ka matlab last 150 px tak hi karna hai */
+  /* box ko automatic chota bada karta hai */
+
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All form</title>
+</head>
+
+<body>
+    <form action="/submit" method="post" enctype="multipart/form-data" autocomplete="on">
+
+        <label for="usernamne">username :</label><br>
+        <input type="text" name="username" id="username" required min="3" maxlength=2"">
+        <br>
+        
+        <label for="email">Email:</label><br>
+        <input type="email" name="email" id="email" required><br>
+        <br>
+
+        <label for="age">Age (18 to 99)</label><br>
+        <input type="number" name="age" id="age" min="18" max="19" required><br>
+        <br>
+
+        <label for="bio">Bio</label><br>
+        <textarea name="bio" id="bio" placeholder="Write your bio here..." rows="4" cols="50"></textarea><br>
+        <br>
+
+        <label for="gender">gender:</label>
+        <select name="gender" id="gender"><br>
+            <option value="">Select..</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option><br>
+
+        </select>
+        <br>
+
+        <label for="avatar">profile picture:</label><br>
+        <input type="file" name="avatar" id="avatar" accept="image/*"><br>
+
+        <button type="submit">Submit</button>
+
+
+    </form>
+
+</body>
+
+</html>

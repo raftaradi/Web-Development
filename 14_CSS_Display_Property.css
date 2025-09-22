@@ -1,0 +1,25 @@
+.block
+{
+    background-color: rgb(11, 19, 230);
+    padding: 10px;
+    margin-bottom:10px;
+    display: block;
+}
+
+.inline
+{
+    background-color: rgb(19, 253, 70);
+    padding: 10px;
+    margin-bottom:10px;
+    display: inline;
+}
+
+.inline-block
+{
+    display: inline-block;
+    background-color: blueviolet;
+    color:white;
+    width:150px;
+    height:50px;
+
+}

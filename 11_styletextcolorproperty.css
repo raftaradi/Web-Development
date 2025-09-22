@@ -1,0 +1,57 @@
+h1 {
+  text-align: center;
+}
+
+p {
+  font-size: 30px;
+  font-style: normal;
+  line-height: 1.5;
+  /* line ke beech me difference */
+  letter-spacing: 2px;
+  /* words ke beech me gap ke liye use hota hai */
+  text-align: justify;
+  /* text apne according justify hota hai */
+}
+
+h2 {
+  font-size: 2em;
+  /* px-Absolute Size */
+  /* em - Relative to Parent Element
+    (device ke according) */
+  /* rem - relative to root element */
+}
+
+strong {
+  font-weight: 800;
+  /* this is for thickness */
+}
+
+.s1 {
+  font-size: 30px;
+  font-style: normal;
+  color: rgb(2, 31, 2);
+  background-color: rgb(187, 226, 10);
+  line-height: 1.5;
+  /* line ke beech me difference */
+  letter-spacing: 2px;
+  /* words ke beech me gap ke liye use hota hai */
+  text-align: start;
+  /* text apne according justify hota hai */
+  text-transform: capitalize;
+  /* har word ka pahla word capital ho jata hai */
+}
+
+.s1 em {
+  text-decoration: line-through;
+  text-transform: uppercase;
+}
+
+.s1 strong {
+  text-decoration: overline;
+  color: blue;
+}
+
+.s2 {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
